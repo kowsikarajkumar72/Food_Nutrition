@@ -1,4 +1,6 @@
 NutriLens --- Food Nutrition Analyzer
+
+
 NutriLens is a Streamlit application that helps users understand the
 food in a meal photo. It uses the Gemini API to recognize visible foods,
 estimate edible portions, and generate approximate nutrition
