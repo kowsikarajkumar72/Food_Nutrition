@@ -48,37 +48,7 @@ Setup
 Use Python 3.10 or newer. Create and activate a virtual environment if
 you prefer to keep project packages separate.
 
-macOS / Linux:
-python3 -m venv .venv
-source .venv/bin/activate
-2. Install dependencies
-Install the project dependencies:
-pip install streamlit pandas pillow python-dotenv google-genai
-If your project has a requirements.txt file, you can instead run:
-pip install -r requirements.txt
-3. Create your Gemini API key
-Create an API key in Google AI Studio, then add it to a .env file in
-the same folder as the main Python app.
-
-Example .env:
-GEMINI_API_KEY=put_your_private_api_key_here
-GEMINI_MODEL=gemini-3.5-flash-lite
-GEMINI_FALLBACK_MODEL=gemini-3.8-flash
-Use model IDs that are currently available to your Google AI Studio /
-Gemini API project. Model availability and access can vary. If a model
-ID is unavailable to your account, replace it with an available model
-ID.
-
-Never commit your .env file or share your API key.
-4. Run the app
-From the project folder, run:
-streamlit run NutriLens_Gemini35_Fixed.py
-Replace NutriLens_Gemini35_Fixed.py with your actual main Python
-filename if it is different.
-
-Streamlit will print a local URL, usually:
-http://localhost:8501
-Open that URL in your browser.
+.
 How to use
 1. Open Analyze a meal.
 2. Upload a clear photo of your food.
@@ -128,12 +98,3 @@ Limitations
   depend on Google's service and your API project.
 - The app is intended for learning and general nutrition awareness,
   not clinical or dietetic use.
-Deployment
-For Streamlit Community Cloud or another hosting service:
-1. Push the app code and requirements.txt to your repository.
-2. Do not upload .env or your API key.
-3. Add GEMINI_API_KEY, GEMINI_MODEL, and optional
-   GEMINI_FALLBACK_MODEL through the hosting platform's
-   secrets/settings.
-4. Set the main Python file as the app entry point.
-5. Confirm the host has permission to access the Gemini API.
